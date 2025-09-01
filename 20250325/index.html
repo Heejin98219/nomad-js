@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!--css 연결-->
+    <link rel="stylesheet" href="./style.css" />
+    <title>새 탭</title>
+  </head>
+  <body>
+    <form class="hidden">
+      <div class="top-Inputs">
+        <input
+        type="text"
+        placeholder="아이디를 입력해주세요"
+        class = "idTbx"
+      />
+      <br>
+      <input
+        type="password"
+        placeholder="비밀번호를 입력해주세요"
+        class = "pwTbx"
+      />
+      <!-- required
+        maxlength="15" -->
+        <br>
+      <input type="submit" value="로그인" class="loginBtn"/>
+      </div>
+      
+      
+      <h1 class="hidden" id="greeting"></h1>
+    </form>
+    <!--시간(타이머)-->
+    <h2 id="clock">00:00:00</h2>
+    <h1 id="greeting" class="hidden"></h1>
+    <!--toDoList 입력 창-->
+    <form id="todo-form">
+      <input type="text" placeholder="오늘 할 일을 입력해 주세요"
+      class="todoTbx"></input>
+    </form>
+    <!--toDoList 목록-->
+    <ul id="todo-list">
+      <li><span>할 일&nbsp;</span>
+      <button class="xBtn">❌</button></li>
+    </ul>
+
+    <div id="quote">
+      <span></span>
+      <span></span>
+    </div>
+    <!--js연결-->
+    <script src="./greetings.js"></script>
+    <script src="./clock.js"></script>
+    <script src="./quotes.js"></script>
+    <script src="./background.js"></script>
+    <script src="./todo.js"></script>
+  </body>
+</html>

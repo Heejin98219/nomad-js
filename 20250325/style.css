@@ -1,0 +1,130 @@
+/*이 파일을 그대로 브라우저에서 열면
+실행이 되는게 아니라
+코드가 열림 */
+
+/* 브라우저는 css를 이렇게 실행하지 않음
+*/
+
+/* 눈누 호출 */
+@font-face {
+  font-family: "KyoboHandwriting2019";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-04@1.0/KyoboHand.woff")
+    format("woff");
+  font-weight: normal;
+  font-display: swap;
+}
+
+/* 노말라이즈 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: 0;
+  list-style: none;
+}
+
+.top-Inputs {
+  margin-left: 2.5rem;
+  text-align: center;
+}
+
+/* 
+1. 아이디 텍스트 박스,
+2. 비밀번호 텍스트 박스,
+3. 로그인 버튼*/
+.idTbx,
+.pwTbx,
+.loginBtn {
+  padding: 0 7px 0 7px;
+  width: 180px;
+  height: 25px;
+  font-size: 12px;
+}
+
+/* 비밀번호 텍스트 박스 */
+.pwTbx {
+  margin: 2.5px 0 5px 0;
+}
+
+/* 로그인 버튼 */
+.loginBtn {
+  cursor: pointer;
+  width: 200px;
+  background-color: #0080ff;
+  border: 2px solid #0080ff;
+  color: white;
+  height: 35px;
+  border-radius: 7px;
+  font-size: 15px;
+}
+
+/* 로그인 버튼 hover */
+.loginBtn:hover {
+  background-color: #0066cc;
+  color: white;
+  border: 2px solid #0066cc;
+}
+
+/* 시간 */
+#clock {
+  border: 2px solid #0080ff;
+  font-size: 3rem;
+  text-align: center;
+  padding: 2.5rem 0 2.5rem 0;
+}
+
+.xBtn {
+  cursor: pointer;
+}
+
+/* 할 일 입력 텍스트 박스 */
+.todayTodos {
+  text-align: center;
+}
+
+/* .quote {
+  display: none;
+} */
+
+/* (화면에 보여지는)
+인삿말 */
+#quote {
+  margin-left: 2.5rem;
+}
+
+.hidden {
+  display: flex;
+  justify-content: right;
+  margin: 1rem 1.5rem 1.5rem 0;
+}
+
+/* toDoList 입력 창
+감싸는 form */
+#todo-form {
+  text-align: center;
+}
+
+.todoTbx {
+  width: 400px;
+  height: 38px;
+  padding-left: 10px;
+  font-size: 16px;
+}
+
+#todo-list {
+  margin: 20px 0 2.5rem 0;
+}
+
+#todo-list > li {
+  text-align: left;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+#quote {
+  font-family: "KyoboHandwriting2019";
+  font-size: 50px;
+  margin: 5rem;
+  display: flex;
+  justify-content: center;
+}
